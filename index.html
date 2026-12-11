@@ -2,239 +2,114 @@
 <html lang="my">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#090d14">
-<meta name="robots" content="noindex,nofollow">
-<title>JAME | Drama Story</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>JAME Drama Story</title>
 <style>
-:root{color-scheme:dark;--bg:#090d14;--panel:#121a27;--panel2:#172234;--line:#263449;--text:#f3f6fb;--muted:#9aa9bd;--accent:#54e0a3;--danger:#ff7272}
-*{box-sizing:border-box}
-body{margin:0;background:radial-gradient(ellipse at top,#14263a 0,#090d14 55%);color:var(--text);font-family:system-ui,-apple-system,"Noto Sans Myanmar",sans-serif;min-height:100vh}
-main{width:min(900px,92%);margin:0 auto;padding:28px 0 60px}
-header{text-align:center;margin:12px 0 28px}
-.logo{font-size:42px;font-weight:900;letter-spacing:5px;color:var(--accent)}
-h1{font-size:22px;margin:5px 0 8px}
-p,.muted{color:var(--muted)}
-header p{margin:0}
-.topbar{display:flex;justify-content:flex-end;margin:0 0 12px}
-button,.button{font:inherit;border:1px solid var(--line);border-radius:11px;padding:11px 15px;background:var(--panel2);color:var(--text);cursor:pointer;font-weight:700}
-button:hover,.button:hover{border-color:var(--accent)}
-.primary{background:var(--accent);color:#07140e;border-color:var(--accent)}
-.danger{border-color:#633c45;color:#ffaaaa}
-input{width:100%;padding:13px 14px;border-radius:11px;border:1px solid var(--line);background:#0e1622;color:var(--text);font:inherit;outline:none}
-input:focus{border-color:var(--accent)}
-#search{margin:20px 0 16px}
-.list{display:grid;gap:11px}
-.card{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:17px;border:1px solid var(--line);border-radius:14px;background:rgba(18,26,39,.94);color:var(--text);text-decoration:none;transition:.15s}
-.card:hover{border-color:var(--accent);transform:translateY(-1px)}
-.card b{color:var(--accent);font-size:13px;white-space:nowrap}
-.empty{padding:24px;text-align:center;color:var(--muted);border:1px dashed var(--line);border-radius:14px}
-footer{text-align:center;color:var(--muted);font-size:12px;margin-top:28px}
-.panel{margin-top:22px;padding:18px;border:1px solid var(--line);border-radius:16px;background:rgba(18,26,39,.96)}
-.panel h2{font-size:19px;margin:0 0 14px}
-.field{display:grid;gap:7px;margin:12px 0}
-.field label{font-size:13px;color:var(--muted)}
-.actions{display:flex;gap:9px;flex-wrap:wrap;margin-top:13px}
-.status{font-size:13px;min-height:20px;color:var(--muted);margin-top:10px}
-.status.error{color:#ff9b9b}.status.ok{color:var(--accent)}
-.adminrow{display:flex;gap:10px;align-items:center;justify-content:space-between;padding:12px 0;border-top:1px solid var(--line)}
-.adminrow strong{display:block;overflow-wrap:anywhere}
-.adminrow small{color:var(--muted);overflow-wrap:anywhere}
-.rowactions{display:flex;gap:7px;flex-shrink:0}
-.hidden{display:none!important}
-.note{font-size:12px;line-height:1.7;color:var(--muted)}
-@media(max-width:560px){main{padding-top:18px}.logo{font-size:36px}.adminrow{align-items:flex-start;flex-direction:column}.rowactions{width:100%}.rowactions button{flex:1}}
+:root{color-scheme:dark;--bg:#090d18;--panel:#121a2b;--line:#26344d;--txt:#f4f6fb;--muted:#aab5c8;--gold:#f5c451;--blue:#6ea8ff}
+*{box-sizing:border-box}body{margin:0;background:linear-gradient(150deg,#101b31,#080b13 55%);color:var(--txt);font-family:system-ui,"Noto Sans Myanmar",sans-serif}
+header{padding:26px 16px;text-align:center;border-bottom:1px solid var(--line)}h1{margin:0;color:var(--gold);letter-spacing:2px}header p{margin:7px 0 0;color:var(--muted)}
+main{max-width:1050px;margin:22px auto;padding:0 14px}.top{display:flex;justify-content:flex-end;margin-bottom:14px}
+button,.btn{border:0;border-radius:9px;padding:10px 14px;background:var(--gold);color:#17120a;font-weight:700;cursor:pointer}
+button.secondary{background:#293750;color:#fff}button.danger{background:#9f3544;color:#fff}
+.panel{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:17px;margin:14px 0}
+input{width:100%;padding:12px;margin:6px 0 13px;border:1px solid var(--line);border-radius:8px;background:#0b1220;color:#fff}
+label{font-size:14px;color:#dce5f5}.row{display:flex;gap:10px;flex-wrap:wrap}.row>*{flex:1}
+.hidden{display:none!important}.muted{color:var(--muted);font-size:13px}.status{margin:10px 0;color:var(--gold)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(155px,1fr));gap:14px;margin-top:16px}
+.card{overflow:hidden;background:var(--panel);border:1px solid var(--line);border-radius:12px}
+.cover{width:100%;aspect-ratio:3/4;object-fit:cover;display:block;background:#202b40}
+.no-cover{aspect-ratio:3/4;display:grid;place-items:center;color:var(--muted);background:#202b40}
+.card-body{padding:11px}.card h3{font-size:15px;line-height:1.5;margin:0 0 10px}.card a{display:block;text-align:center;text-decoration:none;background:#263b60;color:white;border-radius:8px;padding:9px;font-weight:700}
+.admin-item{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:10px 0;border-bottom:1px solid var(--line)}.admin-item:last-child{border:0}.admin-actions{display:flex;gap:6px;flex-shrink:0}.admin-actions button{padding:7px 10px;font-size:12px}
+footer{text-align:center;color:var(--muted);padding:25px;font-size:13px}
 </style>
 </head>
 <body>
+<header><h1>JAME</h1><p>Drama Story<br>ဇာတ်လမ်းများကို ရွေးချယ်ကြည့်ရှုပါ</p></header>
 <main>
-<header>
-  <div class="logo">JAME</div>
-  <h1>Drama Story</h1>
-  <p>ဇာတ်လမ်းများကို ရွေးချယ်ကြည့်ရှုပါ</p>
-</header>
-
-<div class="topbar"><button id="adminToggle" type="button">Admin Login</button></div>
-<section id="loginPanel" class="panel hidden">
-  <h2>Admin Login</h2>
-  <form id="loginForm">
-    <div class="field"><label for="email">Gmail</label><input id="email" type="email" autocomplete="username" required></div>
-    <div class="field"><label for="password">Password</label><input id="password" type="password" autocomplete="current-password" required></div>
-    <div class="actions"><button class="primary" type="submit">Login</button><button id="cancelLogin" type="button">Cancel</button></div>
-  </form>
-  <div id="loginStatus" class="status" aria-live="polite"></div>
-</section>
-
-<section id="adminPanel" class="panel hidden">
-  <div style="display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap">
-    <h2>JAME Admin Panel</h2><button id="logoutBtn" type="button">Logout</button>
-  </div>
-  <p class="note">Drama အသစ်ထည့်ရန်၊ ရှိပြီးသား Drama ကို ပြင်ရန် သို့မဟုတ် ဖျက်ရန် အသုံးပြုပါ။</p>
-  <form id="dramaForm">
-    <input id="dramaId" type="hidden">
-    <div class="field"><label for="title">Drama အမည် *</label><input id="title" required maxlength="180" placeholder="ဥပမာ - နတ်ဘုရားသားတော်"></div>
-    <div class="field"><label for="cover">Cover Image URL (မဖြစ်မနေမဟုတ်)</label><input id="cover" type="url" placeholder="https://..."></div>
-    <div class="field"><label for="telegram">Telegram Link *</label><input id="telegram" type="url" required placeholder="https://t.me/..."></div>
-    <div class="actions"><button class="primary" type="submit" id="saveDrama">Drama သိမ်းမယ်</button><button type="button" id="resetDrama">ရှင်းမယ်</button></div>
-  </form>
-  <div id="adminStatus" class="status" aria-live="polite"></div>
-  <div class="actions"><button id="importStarter" type="button">မူလ Drama ၁၃ ခု ထည့်မယ်</button></div>
-  <p class="note">ဒီခလုတ်ကို Database ထဲမှာ Drama မရှိသေးတဲ့အချိန်မှသာ အသုံးပြုပါ။ ရှိပြီးသားစာရင်းကို ထပ်မထည့်ပါ။</p>
-  <div id="adminList"></div>
-</section>
-
-<input id="search" type="search" placeholder="ဇာတ်လမ်းအမည် ရှာရန်..." aria-label="ဇာတ်လမ်းရှာရန်">
-<p id="count" class="note"></p>
-<section class="list" id="list"><div class="empty">ဇာတ်လမ်းများ ဖတ်ရှုနေသည်...</div></section>
-<footer>JAME Drama Story</footer>
+ <div class="top"><button id="loginToggle" class="secondary">Admin Login</button></div>
+ <section id="loginBox" class="panel hidden">
+  <h3>Admin Login</h3>
+  <label>Gmail</label><input id="email" type="email" autocomplete="username" placeholder="Gmail">
+  <label>Password</label><input id="password" type="password" autocomplete="current-password" placeholder="Password">
+  <div class="row"><button id="loginBtn">Login</button><button id="cancelLogin" class="secondary">Cancel</button></div>
+  <div id="loginStatus" class="status"></div>
+ </section>
+ <section id="admin" class="panel hidden">
+  <div class="row" style="align-items:center"><h3>JAME Admin Panel</h3><button id="logoutBtn" class="secondary">Logout</button></div>
+  <p class="muted">Drama အသစ်ထည့်ရန်၊ ရှိပြီးသား Drama ကို ပြင်ရန် သို့မဟုတ် ဖျက်ရန် အသုံးပြုပါ။</p>
+  <label>Drama အမည် *</label><input id="title" placeholder="ဥပမာ - နတ်ဘုရားသားတော်">
+  <label>Cover Image URL (မဖြစ်မနေမဟုတ်)</label><input id="cover" placeholder="https://...">
+  <label>Telegram Link *</label><input id="telegram" placeholder="https://t.me/...">
+  <div class="row"><button id="saveBtn">Drama သိမ်းမယ်</button><button id="clearBtn" class="secondary">ရှင်းမယ်</button></div>
+  <div id="adminStatus" class="status"></div>
+  <h3>Drama စာရင်း</h3><div id="adminList" class="muted">Loading...</div>
+  <button id="seedBtn" class="secondary" style="margin-top:14px">မူလ Drama ၁၃ ခု ထည့်မယ်</button>
+  <p class="muted">ဒီခလုတ်ကို Database ထဲမှာ Drama မရှိသေးတဲ့အချိန်မှသာ အသုံးပြုပါ။ ရှိပြီးသားစာရင်းကို ထပ်မထည့်ပါ။</p>
+ </section>
+ <section class="panel">
+  <input id="search" placeholder="ဇာတ်လမ်းအမည် ရှာရန်...">
+  <div id="count" class="muted">ပြသထားသော ဇာတ်လမ်း 0 ခု</div>
+  <div id="publicList" class="grid"></div>
+ </section>
 </main>
-
+<footer>JAME Drama Story</footer>
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
 <script>
-const SUPABASE_URL = "https://fqbmhcrnhymmruinuhhw.supabase.co";
-const SUPABASE_ANON_KEY = "sb_publishable_Ge_DkxwoeVhLisL8dKbc3g_zVwqDOoE";
-const OWNER_UID = "5f00b5f4-3bbd-4f73-ba31-d3937a241c11";
-const client = window.supabase.createClient(SUPABASE_URL, SUPABASE_ANON_KEY);
-
-const starter = [
-  {title:"နတ်ဘုရားသားတော်",telegram_url:"https://t.me/c/3963031469/22"},
-  {title:"ဗီလိန် ဧကရာဇ်",telegram_url:"https://t.me/c/3963031469/153"},
-  {title:"ကောင်းကင်ကိုးထပ်",telegram_url:"https://t.me/c/3963031469/274"},
-  {title:"တာအို ဂိုဏ်းချုပ်",telegram_url:"https://t.me/c/3963031469/310"},
-  {title:"အညတရ လုချန် (S1+2)",telegram_url:"https://t.me/c/3963031469/361"},
-  {title:"အညတရ လုချန် (S3)",telegram_url:"https://t.me/c/3963031469/864"},
-  {title:"ငပျင်းဆရာ",telegram_url:"https://t.me/c/3963031469/590"},
-  {title:"လူးထျန်း",telegram_url:"https://t.me/c/3963031469/612"},
-  {title:"လင်းဖုန်း",telegram_url:"https://t.me/c/3963031469/658"},
-  {title:"ကျန်းချန်",telegram_url:"https://t.me/c/3963031469/719"},
-  {title:"ချန်ဟောင်",telegram_url:"https://t.me/c/3963031469/755"},
-  {title:"လင်ရှုန်",telegram_url:"https://t.me/c/3963031469/705"},
-  {title:"လင်းရွှမ်း",telegram_url:"https://t.me/c/3963031469/1050"}
+const SUPABASE_URL="https://fqbmhcrnhymmruinuhhw.supabase.co";
+const SUPABASE_KEY="sb_publishable_Ge_DkxwoeVhLisL8dKbc3g_zVwqDOoE";
+const OWNER_ID="5f00b5f4-3bbd-4f73-ba31-d3937a241c11";
+const db=window.supabase.createClient(SUPABASE_URL,SUPABASE_KEY);
+const starter=[
+["နတ်ဘုရားသားတော်","https://t.me/c/3963031469/22"],
+["ဗီလိန် ဧကရာဇ်","https://t.me/c/3963031469/153"],
+["ကောင်းကင်ကိုးထပ်","https://t.me/c/3963031469/274"],
+["တာအို ဂိုဏ်းချုပ်","https://t.me/c/3963031469/310"],
+["အညတရ လုချန် (S1+2)","https://t.me/c/3963031469/361"],
+["အညတရ လုချန် (S3)","https://t.me/c/3963031469/864"],
+["ငပျင်းဆရာ","https://t.me/c/3963031469/590"],
+["လူးထျန်း","https://t.me/c/3963031469/612"],
+["လင်းဖုန်း","https://t.me/c/3963031469/658"],
+["ကျန်းချန်","https://t.me/c/3963031469/719"],
+["ချန်ဟောင်","https://t.me/c/3963031469/755"],
+["လင်ရှုန်","https://t.me/c/3963031469/705"],
+["လင်းရွှမ်း","https://t.me/c/3963031469/1050"]
 ];
-
-const $ = id => document.getElementById(id);
-let dramas = [];
-let ownerSession = false;
-
-function setStatus(id, message, type="") {
-  const el = $(id); el.textContent = message; el.className = "status " + type;
+let dramas=[],editingId=null;
+const $=id=>document.getElementById(id);
+function esc(s){return String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));}
+function safeUrl(s){try{const u=new URL(s);return ["http:","https:"].includes(u.protocol)?u.href:""}catch{return""}}
+function msg(id,t){$(id).textContent=t}
+async function load(){
+ const {data,error}=await db.from("dramas").select("*").order("created_at",{ascending:false});
+ if(error){msg("count","Database ဖတ်မရပါ: "+error.message);return}
+ dramas=data||[];render();
+ if(!(await db.auth.getSession()).data.session?.user?.id===OWNER_ID){} 
+ if((await db.auth.getSession()).data.session?.user?.id===OWNER_ID)renderAdmin();
 }
-function safeUrl(value) {
-  try { const u = new URL(value); return u.protocol === "https:" ? u.href : ""; }
-  catch { return ""; }
+function render(){
+ const q=$("search").value.trim().toLowerCase();
+ const list=dramas.filter(d=>(d.title||"").toLowerCase().includes(q));
+ $("count").textContent=`ပြသထားသော ဇာတ်လမ်း ${list.length} ခု`;
+ $("publicList").innerHTML=list.length?list.map(d=>{
+  const img=safeUrl(d.cover_url);
+  return `<article class="card">${img?`<img class="cover" src="${esc(img)}" alt="${esc(d.title)}" loading="lazy" onerror="this.outerHTML='<div class=&quot;no-cover&quot;>Cover မရှိပါ</div>'">`:`<div class="no-cover">Cover မရှိပါ</div>`}<div class="card-body"><h3>${esc(d.title)}</h3><a href="${esc(safeUrl(d.telegram_url))}" target="_blank" rel="noopener">ကြည့်ရန် ↗</a></div></article>`;
+ }).join(""):"<p>ဇာတ်လမ်း မတွေ့ပါ။</p>";
 }
-function renderList() {
-  const q = $("search").value.trim().toLocaleLowerCase();
-  const filtered = dramas.filter(d => (d.title || "").toLocaleLowerCase().includes(q));
-  $("count").textContent = "ပြသထားသော ဇာတ်လမ်း " + filtered.length + " ခု";
-  const list = $("list"); list.replaceChildren();
-  if (!filtered.length) {
-    const empty = document.createElement("div"); empty.className = "empty";
-    empty.textContent = "ဇာတ်လမ်း မတွေ့ပါ။"; list.append(empty); return;
-  }
-  filtered.forEach(d => {
-    const a = document.createElement("a"); a.className = "card";
-    a.href = safeUrl(d.telegram_url) || "#"; a.target = "_blank"; a.rel = "noopener noreferrer";
-    const span = document.createElement("span"); span.textContent = d.title || "Untitled";
-    const b = document.createElement("b"); b.textContent = "ကြည့်ရန် ↗";
-    a.append(span,b); list.append(a);
-  });
+function renderAdmin(){
+ $("adminList").innerHTML=dramas.length?dramas.map(d=>`<div class="admin-item"><div><b>${esc(d.title)}</b><div class="muted">${esc(d.telegram_url)}</div></div><div class="admin-actions"><button class="secondary" onclick="editDrama(${d.id})">ပြင်မယ်</button><button class="danger" onclick="deleteDrama(${d.id})">ဖျက်မယ်</button></div></div>`).join(""):"Database ထဲမှာ Drama မရှိသေးပါ။";
 }
-function renderAdminList() {
-  const root = $("adminList"); root.replaceChildren();
-  if (!dramas.length) {
-    const p = document.createElement("p"); p.className = "note"; p.textContent = "Database ထဲမှာ Drama မရှိသေးပါ။";
-    root.append(p); return;
-  }
-  dramas.forEach(d => {
-    const row = document.createElement("div"); row.className = "adminrow";
-    const info = document.createElement("div");
-    const name = document.createElement("strong"); name.textContent = d.title;
-    const link = document.createElement("small"); link.textContent = d.telegram_url;
-    info.append(name,link);
-    const actions = document.createElement("div"); actions.className = "rowactions";
-    const edit = document.createElement("button"); edit.type = "button"; edit.textContent = "ပြင်မယ်";
-    edit.addEventListener("click", () => {
-      $("dramaId").value = d.id; $("title").value = d.title || "";
-      $("cover").value = d.cover_url || ""; $("telegram").value = d.telegram_url || "";
-      $("saveDrama").textContent = "ပြင်ဆင်ချက် သိမ်းမယ်";
-      $("dramaForm").scrollIntoView({behavior:"smooth",block:"center"});
-    });
-    const del = document.createElement("button"); del.type = "button"; del.className = "danger"; del.textContent = "ဖျက်မယ်";
-    del.addEventListener("click", async () => {
-      if (!confirm("ဒီ Drama ကို ဖျက်မှာ သေချာပါသလား?")) return;
-      const {error} = await client.from("dramas").delete().eq("id",d.id);
-      if (error) { setStatus("adminStatus","ဖျက်မရပါ: "+error.message,"error"); return; }
-      setStatus("adminStatus","ဖျက်ပြီးပါပြီ။","ok"); await loadDramas();
-    });
-    actions.append(edit,del); row.append(info,actions); root.append(row);
-  });
-}
-async function loadDramas() {
-  const {data,error} = await client.from("dramas").select("id,title,cover_url,telegram_url,created_at").order("id",{ascending:false});
-  if (error) {
-    $("list").textContent = "စာရင်းဖတ်မရပါ။ အင်တာနက်နှင့် Supabase Policy ကို စစ်ဆေးပါ။";
-    $("list").className = "empty"; return;
-  }
-  dramas = data || []; renderList();
-  if (ownerSession) renderAdminList();
-}
-async function refreshSession() {
-  const {data} = await client.auth.getSession();
-  const user = data.session?.user;
-  ownerSession = !!user && user.id === OWNER_UID;
-  $("loginPanel").classList.add("hidden");
-  $("adminPanel").classList.toggle("hidden",!ownerSession);
-  $("adminToggle").classList.toggle("hidden",ownerSession);
-  if (ownerSession) renderAdminList();
-}
-$("search").addEventListener("input",renderList);
-$("adminToggle").addEventListener("click",()=>$("loginPanel").classList.toggle("hidden"));
-$("cancelLogin").addEventListener("click",()=>$("loginPanel").classList.add("hidden"));
-$("loginForm").addEventListener("submit",async e=>{
-  e.preventDefault(); setStatus("loginStatus","ဝင်ရောက်နေသည်...");
-  const {error} = await client.auth.signInWithPassword({email:$("email").value.trim(),password:$("password").value});
-  if (error) { setStatus("loginStatus","Login မအောင်မြင်ပါ: "+error.message,"error"); return; }
-  await refreshSession();
-  if (!ownerSession) {
-    await client.auth.signOut();
-    setStatus("loginStatus","ဒီ Account မှာ Admin ခွင့်ပြုချက် မရှိပါ။","error"); return;
-  }
-  $("password").value = ""; setStatus("loginStatus","Login အောင်မြင်ပါပြီ။","ok");
-  await loadDramas();
-});
-$("logoutBtn").addEventListener("click",async()=>{await client.auth.signOut();ownerSession=false;$("adminPanel").classList.add("hidden");$("adminToggle").classList.remove("hidden");});
-$("resetDrama").addEventListener("click",()=>{
-  $("dramaForm").reset(); $("dramaId").value=""; $("saveDrama").textContent="Drama သိမ်းမယ်";
-  setStatus("adminStatus","");
-});
-$("dramaForm").addEventListener("submit",async e=>{
-  e.preventDefault();
-  if (!ownerSession) {setStatus("adminStatus","Admin Login ပြန်ဝင်ပါ။","error");return;}
-  const title=$("title").value.trim(), telegram=safeUrl($("telegram").value.trim());
-  const cover=$("cover").value.trim()?safeUrl($("cover").value.trim()):null;
-  if (!title || !telegram || ($("cover").value.trim() && !cover)) {
-    setStatus("adminStatus","Drama အမည်နဲ့ မှန်ကန်တဲ့ HTTPS Telegram Link ထည့်ပါ။ Cover Link မှားနေနိုင်ပါတယ်။","error");return;
-  }
-  const record={title,cover_url:cover,telegram_url:telegram};
-  const id=$("dramaId").value;
-  const result=id
-    ? await client.from("dramas").update(record).eq("id",id)
-    : await client.from("dramas").insert(record);
-  if (result.error) {setStatus("adminStatus","သိမ်းမရပါ: "+result.error.message,"error");return;}
-  $("dramaForm").reset(); $("dramaId").value=""; $("saveDrama").textContent="Drama သိမ်းမယ်";
-  setStatus("adminStatus","သိမ်းဆည်းပြီးပါပြီ။","ok"); await loadDramas();
-});
-$("importStarter").addEventListener("click",async()=>{
-  if (!ownerSession) {setStatus("adminStatus","Admin Login ပြန်ဝင်ပါ။","error");return;}
-  if (dramas.length) {setStatus("adminStatus","Database ထဲမှာ Drama ရှိပြီးသားဖြစ်လို့ ထပ်မထည့်ပါ။","error");return;}
-  if (!confirm("မူလ Drama ၁၃ ခုကို Database ထဲ ထည့်မှာ သေချာပါသလား?")) return;
-  const {error}=await client.from("dramas").insert(starter);
-  if(error){setStatus("adminStatus","ထည့်မရပါ: "+error.message,"error");return;}
-  setStatus("adminStatus","မူလ Drama ၁၃ ခု ထည့်ပြီးပါပြီ။","ok");await loadDramas();
-});
-client.auth.onAuthStateChange(()=>{setTimeout(refreshSession,0);});
-(async()=>{await refreshSession();await loadDramas();})();
+function clearForm(){editingId=null;$("title").value="";$("cover").value="";$("telegram").value="";$("saveBtn").textContent="Drama သိမ်းမယ်";msg("adminStatus","")}
+window.editDrama=id=>{const d=dramas.find(x=>x.id===id);if(!d)return;editingId=id;$("title").value=d.title;$("cover").value=d.cover_url||"";$("telegram").value=d.telegram_url;$("saveBtn").textContent="ပြင်ဆင်ချက် သိမ်းမယ်";window.scrollTo({top:0,behavior:"smooth"})};
+window.deleteDrama=async id=>{if(!confirm("ဒီ Drama ကို ဖျက်မှာ သေချာပါသလား?"))return;const {error}=await db.from("dramas").delete().eq("id",id);msg("adminStatus",error?error.message:"ဖျက်ပြီးပါပြီ။");await load()};
+$("loginToggle").onclick=()=>$("loginBox").classList.toggle("hidden");
+$("cancelLogin").onclick=()=>$("loginBox").classList.add("hidden");
+$("loginBtn").onclick=async()=>{msg("loginStatus","ဝင်နေသည်...");const {data,error}=await db.auth.signInWithPassword({email:$("email").value.trim(),password:$("password").value});if(error){msg("loginStatus",error.message);return}if(data.user.id!==OWNER_ID){await db.auth.signOut();msg("loginStatus","ဒီအကောင့်မှာ Admin ခွင့်ပြုချက်မရှိပါ။");return}$("loginBox").classList.add("hidden");$("admin").classList.remove("hidden");$("loginToggle").classList.add("hidden");await load()};
+$("logoutBtn").onclick=async()=>{await db.auth.signOut();$("admin").classList.add("hidden");$("loginToggle").classList.remove("hidden");clearForm()};
+$("saveBtn").onclick=async()=>{const title=$("title").value.trim(),cover=$("cover").value.trim(),telegram=$("telegram").value.trim();if(!title||!telegram){msg("adminStatus","Drama အမည်နဲ့ Telegram Link ဖြည့်ပါ။");return}if(!safeUrl(telegram)|| (cover&&!safeUrl(cover))){msg("adminStatus","Link ကို https:// နဲ့ စတင်တဲ့ URL မှန်မှန်ထည့်ပါ။");return}const payload={title,cover_url:cover||null,telegram_url:telegram};const result=editingId?await db.from("dramas").update(payload).eq("id",editingId):await db.from("dramas").insert(payload);if(result.error){msg("adminStatus",result.error.message);return}msg("adminStatus","သိမ်းပြီးပါပြီ။");clearForm();await load()};
+$("clearBtn").onclick=clearForm;
+$("seedBtn").onclick=async()=>{if(dramas.length){msg("adminStatus","Database ထဲမှာ Drama ရှိပြီးသားဖြစ်လို့ ထပ်မထည့်ပါ။");return}const {error}=await db.from("dramas").insert(starter.map(([title,telegram_url])=>({title,telegram_url})));msg("adminStatus",error?error.message:"မူလ Drama ၁၃ ခု ထည့်ပြီးပါပြီ။");await load()};
+$("search").oninput=render;
+(async()=>{const {data}=await db.auth.getSession();if(data.session?.user?.id===OWNER_ID){$("admin").classList.remove("hidden");$("loginToggle").classList.add("hidden")}await load()})();
 </script>
-</body>
-</html>
+</body></html>
