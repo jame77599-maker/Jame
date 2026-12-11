@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="my">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>JAME | Drama Story</title>
+<style>
+:root{color-scheme:dark;--bg:#090d14;--panel:#121a27;--line:#263449;--text:#f3f6fb;--muted:#9aa9bd;--accent:#54e0a3}
+*{box-sizing:border-box}
+body{margin:0;background:radial-gradient(ellipse at top,#14263a 0,#090d14 55%);color:var(--text);font-family:system-ui,-apple-system,"Noto Sans Myanmar",sans-serif;min-height:100vh}
+main{width:min(760px,92%);margin:0 auto;padding:42px 0 60px}
+header{text-align:center;margin-bottom:28px}
+.logo{font-size:42px;font-weight:900;letter-spacing:5px;color:var(--accent)}
+h1{font-size:22px;margin:5px 0 8px}
+p{color:var(--muted);margin:0}
+input{width:100%;padding:15px 16px;border-radius:13px;border:1px solid var(--line);background:#0e1622;color:var(--text);font:inherit;margin:22px 0 16px;outline:none}
+input:focus{border-color:var(--accent)}
+.list{display:grid;gap:11px}
+.card{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:17px;border:1px solid var(--line);border-radius:14px;background:rgba(18,26,39,.94);color:var(--text);text-decoration:none;transition:.15s}
+.card:hover{border-color:var(--accent);transform:translateY(-1px)}
+.card b{color:var(--accent);font-size:13px;white-space:nowrap}
+footer{text-align:center;color:var(--muted);font-size:12px;margin-top:28px}
+</style>
+</head>
+<body>
+<main>
+<header><div class="logo">JAME</div><h1>Drama Story</h1><p>ဇာတ်လမ်းများကို ရွေးချယ်ကြည့်ရှုပါ</p></header>
+<input id="search" type="search" placeholder="ဇာတ်လမ်းအမည် ရှာရန်..." aria-label="ဇာတ်လမ်းရှာရန်">
+<section class="list" id="list">
+<a class="card" href="https://t.me/c/3963031469/22" target="_blank" rel="noopener noreferrer"><span>နတ်ဘုရားသားတော်</span><b>ကြည့်ရန် ↗</b></a>
+<a class="card" href="https://t.me/c/3963031469/153" target="_blank" rel="noopener noreferrer"><span>ဗီလိန် ဧကရာဇ်</span><b>ကြည့်ရန် ↗</b></a>
+<a class="card" href="https://t.me/c/3963031469/274" target="_blank" rel="noopener noreferrer"><span>ကောင်းကင်ကိုးထပ်</span><b>ကြည့်ရန် ↗</b></a>
+<a class="card" href="https://t.me/c/3963031469/310" target="_blank" rel="noopener noreferrer"><span>တာအို ဂိုဏ်းချုပ်</span><b>ကြည့်ရန် ↗</b></a>
+<a class="card" href="https://t.me/c/3963031469/361" target="_blank" rel="noopener noreferrer"><span>အညတရ လုချန် (S1+2)</span><b>ကြည့်ရန် ↗</b></a>
+<a class="card" href="https://t.me/c/3963031469/864" target="_blank" rel="noopener noreferrer"><span>အညတရ လုချန် (S3)</span><b>ကြည့်ရန် ↗</b></a>
+<a class="card" href="https://t.me/c/3963031469/590" target="_blank" rel="noopener noreferrer"><span>ငပျင်းဆရာ</span><b>ကြည့်ရန် ↗</b></a>
+<a class="card" href="https://t.me/c/3963031469/612" target="_blank" rel="noopener noreferrer"><span>လူးထျန်း</span><b>ကြည့်ရန် ↗</b></a>
+<a class="card" href="https://t.me/c/3963031469/658" target="_blank" rel="noopener noreferrer"><span>လင်းဖုန်း</span><b>ကြည့်ရန် ↗</b></a>
+<a class="card" href="https://t.me/c/3963031469/719" target="_blank" rel="noopener noreferrer"><span>ကျန်းချန်</span><b>ကြည့်ရန် ↗</b></a>
+<a class="card" href="https://t.me/c/3963031469/755" target="_blank" rel="noopener noreferrer"><span>ချန်ဟောင်</span><b>ကြည့်ရန် ↗</b></a>
+<a class="card" href="https://t.me/c/3963031469/705" target="_blank" rel="noopener noreferrer"><span>လင်ရှုန်</span><b>ကြည့်ရန် ↗</b></a>
+<a class="card" href="https://t.me/c/3963031469/1050" target="_blank" rel="noopener noreferrer"><span>လင်းရွှမ်း</span><b>ကြည့်ရန် ↗</b></a>
+</section>
+<footer>JAME Drama Story</footer>
+</main>
+<script>
+const search = document.getElementById('search');
+const cards = [...document.querySelectorAll('.card')];
+search.addEventListener('input', () => {
+  const q = search.value.trim().toLocaleLowerCase();
+  cards.forEach(card => {
+    card.hidden = !card.textContent.toLocaleLowerCase().includes(q);
+  });
+});
+</script>
+</body>
+</html>
